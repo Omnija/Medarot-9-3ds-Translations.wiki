@@ -18,13 +18,13 @@
 
 2. Decrypt then Extract Update.cia version 1.1
 3. Place (UPDATE) romfs files into the extracted romfs.
-4. YES! Overwrite the files...
 
 >Example 
 
-![image](https://user-images.githubusercontent.com/5616878/178847129-c89d8dee-b8e2-4eaa-a927-18f21ee1493c.png)
+![image](https://user-images.githubusercontent.com/5616878/178848640-e9cf7e02-1e1a-4830-9f13-daf37bf1f425.png)
 
-4. Repack folder back into CIA, then install update cia
+4. YES! Overwrite the files...
+5. Repack folder back into CIA, then install update cia
 
 
 > NOTE:
