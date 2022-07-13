@@ -1,6 +1,6 @@
-# Installation:
+## Installation:
 
-## Option 1 -> Using LumaFS
+# Option 1 -> Using LumaFS
 
 ### STEP 1
 1. Place the (GAME) romfs files into the /luma/titles/ on your SD card
@@ -29,7 +29,7 @@
 4. Repack folder back into CIA, then install update cia
 
 
-### NOTE:
+> NOTE:
 **LumaFS will ONLY work for the BASE GAME files.**
 
 **YOU MUST INSTALL CIA WITH UPDATE ROMFS.**
@@ -38,9 +38,9 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 ---
 
 
-### Option 2 -> Using Cia
+# Option 2 -> Using Cia
 
-1. Decrypt then Extract CIA file
+1. Decrypt then Extract Medarot 9 & Update Cia
 2. Replace files with in the romfs + exefs
 3. Rebuild and install
 
