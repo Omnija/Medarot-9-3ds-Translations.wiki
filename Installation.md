@@ -3,7 +3,7 @@
 ## Option 1 -> Using LumaFS
 
 ### STEP 1
-1. Place the GAME romfs files into the /luma/titles/ on your SD card
+1. Place the (GAME) romfs files into the /luma/titles/ on your SD card
 
 | Version | TitleID |
 | --- | --- |
