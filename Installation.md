@@ -1,5 +1,3 @@
-## Installation:
-
 # Option 1 -> Using LumaFS
 
 ### STEP 1
