@@ -1,4 +1,4 @@
-# Option 1 -> Using LumaFS
+# Option 1 -> Using LumaFS & Update Cia
 
 ### STEP 1
 1. Place the (GAME) romfs files into the /luma/titles/ on your SD card
@@ -36,7 +36,7 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 ---
 
 
-# Option 2 -> Using Cia
+# Option 2 -> CIA Only
 
 1. Decrypt then Extract Medarot 9 & Update Cia
 2. Replace files with in the romfs + exefs
