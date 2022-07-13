@@ -2,7 +2,7 @@
 
 >Stats
 
-| Abbreviations | Action |
+| Abbreviations | Stats |
 | --- | --- |
 | Armor | Part Health Pool |
 | RoS | Rate of Success |
@@ -17,7 +17,7 @@
 
 >Attributes
 
-| Abbreviations | Action |
+| Abbreviations | Effects |
 | --- | --- |
 | AB | Abilities |
 | MV | Movements |
