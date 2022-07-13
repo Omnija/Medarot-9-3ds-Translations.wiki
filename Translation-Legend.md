@@ -23,7 +23,7 @@
 | MV | Movements |
 | HV | Heavy (Weight of part) |
 
->During Battle
+>Battle Actions
 
 | Abbreviations | Action |
 | --- | --- |
