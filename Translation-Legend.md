@@ -44,9 +44,16 @@
 | MC | Medachange |
 | Spc | Special |
 | COMP | Compatibility |
-| --- | --- |
-| --- | --- |
-| --- | --- |
+| ACT | Action (support move) |
+| GUN | Gunpowder |
+| CHN | Chain Damage |
+| Link | Continuity |
+| Output | (-) but boost other stats |
+| Dire | Emergency or urgent? |
+| EFF | effect |
+| Fght | Fight/Fighting |
+| Shot | Shoot/Shooting |
+
 
 ## Field Terrains
 
