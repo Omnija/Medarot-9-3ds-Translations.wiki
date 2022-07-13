@@ -4,6 +4,7 @@
 
 | Abbreviations | Action |
 | --- | --- |
+| Armor | Part Health Pool |
 | RoS | Rate of Success |
 | Pow | Power |
 | Heat | Starting an Action |
@@ -29,6 +30,23 @@
 | END | Endure (Receiving without DEF/EVA) |
 | EVA | Evasion (Chance to avoid DMG) |
 | DEF | Defense (Reduce DMG) |
+
+## Medalia
+
+| Abbreviations | Effect |
+| --- | --- |
+| SP ENH | Super Enhancement |
+| ENH | Enhancement |
+| ARMR  | Armour |
+| H/C  | Heating & Cooling |
+| All Up | Full performance |
+| CG | Charge Guage |
+| MC | Medachange |
+| Spc | Special |
+| COMP | Compatibility |
+| --- | --- |
+| --- | --- |
+| --- | --- |
 
 ## Field Terrains
 
