@@ -36,7 +36,7 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 ---
 
 
-# Option 2 -> CIA Only
+# Option 2 -> Game & Update Cia
 
 1. Decrypt then Extract Medarot 9 & Update Cia
 2. Replace files with in the romfs + exefs
