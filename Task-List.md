@@ -1,4 +1,7 @@
-This is a quick list of things we haven't translated
+### This is a quick list of things we haven't translated
+
+***
+
 
 - [ ] NPC Names
 - [ ] Dialogues
@@ -17,6 +20,9 @@ This is a quick list of things we haven't translated
 > Started But not Finished
 - [=] Female Protagonist
 
-Things we want to learn how to-do
+### Things we want to learn how to-do
+
+***
+
 - [ ] Importing/Repalacing Medarot Models
 - [ ] Adding New Medarot
