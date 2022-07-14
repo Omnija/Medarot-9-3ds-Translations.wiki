@@ -4,12 +4,13 @@ This is a quick list of things we haven't translated
 - [ ] Dialogues
 - [ ] Story
 - [ ] Events
-- [ ] Leader Skills
-- [ ] Activity List
-- [ ] Medadex
-- [ ] Key Item Descriptions
 - [ ] Map Labels
+- [ ] Activity Titles
+- [ ] Medadex Titles
+- [ ] Medadex Descriptions
+- [ ] Key Item Descriptions
 - [ ] Meda Album Descriptions
-- [ ] Meda Part [Long] Descriptions
+- [ ] Meda Part Descriptions
 - [ ] Rotation Descriptions
-- [ ] Rotation Design Section
+- [ ] Rotation Design Buttons
+- [ ] Rotation Design Descriptions
