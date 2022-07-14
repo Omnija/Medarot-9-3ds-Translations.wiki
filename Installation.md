@@ -29,7 +29,7 @@
 5. Repack folder back into CIA, then install update cia
 
 
-## Important:
+#### Important:
 **LumaFS will ONLY work for the BASE GAME files.**
 **You must install the update to use the update files.**
 
