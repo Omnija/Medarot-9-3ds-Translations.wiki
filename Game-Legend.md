@@ -1,6 +1,6 @@
-## Stats & Attributes
+### Stats & Attributes
 
->Stats
+>`Stats`
 
 | Abbreviations | Stats |
 | --- | --- |
@@ -15,7 +15,7 @@
 | Fght | Fight/Strike (Melee) |
 | Shot | Shoot/Shooting (Ranged) |
 
->Attributes
+>`Attributes`
 
 | Abbreviations | Effects |
 | --- | --- |
@@ -23,7 +23,7 @@
 | MV | Movements |
 | HV | Heavy (Weight of part) |
 
->Battle Actions
+>`Battle Actions`
 
 | Abbreviations | Action |
 | --- | --- |
@@ -31,7 +31,7 @@
 | EVA | Evasion (Chance to avoid DMG) |
 | DEF | Defense (Reduce DMG) |
 
-## Medalia
+### Medalia Bonuses
 
 | Abbreviations | Effect |
 | --- | --- |
@@ -55,7 +55,7 @@
 | Shot | Shoot/Shooting |
 
 
-## Field Terrains
+### Field Terrains
 
 | Abbreviations | Field |
 | --- | --- |
