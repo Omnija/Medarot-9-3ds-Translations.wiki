@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/5616878/178846491-966d97d2-9c1b-4fa0-840b-47e77f8d95ad.png)
 
 
-## STEP 2
+### STEP 2
 > Update files need to be installed with the Update CIA
 
 2. Decrypt then Extract Update.cia version 1.1
