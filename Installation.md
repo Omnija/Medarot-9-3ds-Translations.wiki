@@ -36,7 +36,7 @@
 Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736353fa58e4fcbb42) if your having issues.
 ***
 
-## Option 2 -> Game & Update Cia
+## Option 2 -> Game & Update Cias
 
 > Repeat (STEP 2) but with base game.
 
@@ -54,7 +54,7 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 
 # Citra
 
-1. Right click medarot 9 "Open mods location"
+1. Right click Medarot 9 "Open mods location"
 > Example
 
 ![image](https://user-images.githubusercontent.com/5616878/179116597-83a0e167-8813-4f09-a23a-86afdc0faa81.png)
