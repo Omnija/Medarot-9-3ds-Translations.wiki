@@ -14,6 +14,7 @@
 | Num | # of HEAD uses |
 | Fght | Fight/Strike (Melee) |
 | Shot | Shoot/Shooting (Ranged) |
+| Chain | Penetration/ Linked Damage |
 
 >Attributes
 
