@@ -1,4 +1,4 @@
-### Stats & Attributes
+### Attributes
 
 >`Stats`
 
@@ -14,11 +14,6 @@
 | Num | # of HEAD uses |
 | Fght | Fight/Strike (Melee) |
 | Shot | Shoot/Shooting (Ranged) |
-
->`Attributes`
-
-| Abbreviations | Effects |
-| --- | --- |
 | AB | Abilities |
 | MV | Movements |
 | HV | Heavy (Weight of part) |
@@ -31,7 +26,7 @@
 | EVA | Evasion (Chance to avoid DMG) |
 | DEF | Defense (Reduce DMG) |
 
-### Medalia Bonuses
+### Medalia
 
 | Abbreviations | Effect |
 | --- | --- |
@@ -55,7 +50,7 @@
 | Shot | Shoot/Shooting |
 
 
-### Field Terrains
+### Fields
 
 | Abbreviations | Field |
 | --- | --- |
