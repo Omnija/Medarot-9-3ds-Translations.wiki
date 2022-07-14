@@ -13,3 +13,4 @@ This is a quick list of things we haven't translated
 - [ ] Meda Part [Long] Descriptions
 - [ ] Rotation Descriptions
 - [ ] Rotation Design Section
+- [ ] Graphic Images
