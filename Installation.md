@@ -64,4 +64,4 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 
 ![image](https://user-images.githubusercontent.com/5616878/179116796-e766a31a-000e-4fc9-a9d8-8752df726c99.png)
 
-3. You DONE... make sure to also have the latest Medarot 9 Update version 1.1 installed.
+3. You're DONE... make sure to also have the latest Medarot 9 Update version 1.1 installed.
