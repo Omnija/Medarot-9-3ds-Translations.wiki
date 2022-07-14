@@ -36,7 +36,7 @@
 Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736353fa58e4fcbb42) if your having issues.
 ***
 
-#@ Option 2 -> Game & Update Cia
+## Option 2 -> Game & Update Cia
 
 > Repeat (STEP 2) but with base game.
 
@@ -44,7 +44,7 @@ Follow this [LumaFS Guide](https://gist.github.com/PixelSergey/5dbb4a9b90d290736
 2. Replace files with in the romfs + exefs
 3. Rebuild and install
 
-## Update Reminder Fix
+### Update Reminder Fix
 | Value | Number |
 | --- | --- |
 | Minor | 3 |
