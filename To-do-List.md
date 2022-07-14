@@ -3,7 +3,7 @@ This is a quick list of things we haven't translated
 - [ ] NPC Names
 - [ ] Dialogues
 - [ ] Story
-- [ ] Events
+- [=] Events
 - [ ] Map Labels
 - [ ] Activity Titles
 - [ ] Medadex Titles
@@ -14,3 +14,9 @@ This is a quick list of things we haven't translated
 - [ ] Rotation Descriptions
 - [ ] Rotation Design Buttons
 - [ ] Rotation Design Descriptions
+> Started But not Finished
+- [=] Female Protagonist
+
+Things we want to learn how to-do later
+- [ ] Importing/Repalacing Medarot Models
+- [ ] Adding New Medarot
