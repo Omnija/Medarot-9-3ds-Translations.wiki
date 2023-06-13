@@ -28,6 +28,7 @@
 
 ### Medalia
 >`Bonus`
+
 | Abbreviations | Effect |
 | --- | --- |
 | SP ENH | Super Enhancement |
@@ -52,6 +53,7 @@
 
 ### Fields
 >`Types`
+
 | Abbreviations | Field |
 | --- | --- |
 | T | Forest |
